@@ -27,12 +27,12 @@ const pacifico = Pacifico({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://example.com"),
+  metadataBase: new URL("https://bgsalan.my.id"),
   title: "Bagas Alan Nugroho",
   description: "Halo, saya Bagas. Tertarik ke dunia backend & cloud, fokus mendalami Go, Linux, Docker, dan DevOps.",
   openGraph: {
     type: "website",
-    url: "https://example.com",
+    url: "https://bgsalan.my.id",
     title: "Bagas Alan Nugroho",
     description: "Halo, saya Bagas. Tertarik ke dunia backend & cloud, fokus mendalami Go, Linux, Docker, dan DevOps.",
     siteName: "Bagas Alan Nugroho",

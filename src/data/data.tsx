@@ -76,6 +76,18 @@ export const data = {
 
   projects: [
     {
+      title: "Ringkas - Scalable URL Shortener",
+      href: "https://github.com/bgsAlan/scalable-url-shorttener",
+      dates: "2026",
+      active: true,
+      type: "Personal Project",
+      technologies: ["Go", "Vue 3", "TypeScript", "PostgreSQL", "Redis", "Docker"],
+      description: "Platform URL shortener full-stack berarsitektur modular monolith dengan cache dan Pub/Sub Redis untuk analitik real-time via SSE, REST API ber-scope, webhook HMAC, Prometheus/Grafana, serta scaling di balik Nginx/Caddy.",
+      image: "/projects/ringkas.webp",
+      video: "",
+      thumbnail: "",
+    },
+    {
       title: "Sintesa Apparel - Custom Apparel E-Commerce",
       href: "https://github.com/bgsAlan/Sintesa-app-study-case",
       dates: "2026",

@@ -39,7 +39,7 @@ export default async function OGImage() {
                             boxShadow: "0 0 16px #22c55e",
                         }}
                     />
-                    example.com
+                    bgsalan.my.id
                 </div>
 
                 <div style={{ display: "flex", flexDirection: "column", gap: "24px" }}>

@@ -4,6 +4,7 @@ Personal portfolio website built with **Next.js 15**, **React 19**, **TypeScript
 
 Halo, saya tertarik ke dunia backend & cloud. Sekarang lagi fokus mendalami Go, Linux, Docker, backend, dan DevOps.
 
+- **Live:** [bgsalan.my.id](https://bgsalan.my.id)
 - **Location:** Sukoharjo, Jawa Tengah, Indonesia
 - **Education:** D3 Teknik Informatika, Universitas Sebelas Maret (2025 - 2028, Expected Graduate)
 - **Links:** [GitHub](https://github.com/bgsAlan) | [LinkedIn](https://www.linkedin.com/in/balan911) | [Instagram](https://www.instagram.com/b.alan911/) | [Email](mailto:bagasalan09@gmail.com)
@@ -40,7 +41,7 @@ npm run lint
 - Profile bio, projects, experience, tools, links, and Spotify embed: `src/data/data.tsx`
 - Hero text, photo (`public/profile.jpg`), and timezone (`Asia/Jakarta`): `src/components/home/hero.tsx`
 - Education section and UNS logo (`public/experience/uns-logo.png`): `src/components/home/experience.tsx`
-- Site URL before deploying: replace `https://example.com` in `src/app/layout.tsx`, `src/app/robots.ts`, `src/app/sitemap.ts`, `next-sitemap.config.js`, and `src/app/opengraph-image.tsx`
+- Site URL: configured as `https://bgsalan.my.id` in `src/app/layout.tsx`, `src/app/robots.ts`, `src/app/sitemap.ts`, `next-sitemap.config.js`, and `src/app/opengraph-image.tsx`
 
 ## Attribution & License
 
